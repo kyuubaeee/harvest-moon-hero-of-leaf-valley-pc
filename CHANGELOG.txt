@@ -1,0 +1,44 @@
+Harvest Moon: Hero of Leaf Valley - PC version
+Changelog
+
+Version 1.5 (26 December 2026)
+- Music: fixed songs stopping after playing once (about 2 to 3 minutes). They now repeat, as in the original game.
+- Dialogue portraits: all characters and all their expressions are now HD (193 added). Before, many were still at PSP quality.
+- HD textures: the Recipes page with its cookware icons, and the Fish Print Album.
+
+Version 1.4 (25 December 2026)
+- HD textures: 38 more added, for crops, flowers, mushrooms, milk and egg icons, and the Shipped and Biggest Catches pages.
+- Item icons: removed stray marks around the edges of 41 icons.
+- Checked in the game: Balance Sheet, Shipped, Biggest Catches, Character Profiles and Tool Box pages.
+
+Version 1.3 (25 December 2026)
+- HD textures: grass, roads, road edges, bushes, trees, cliffs and the stars had lost their fine grain and looked smeared. The original grain is now put back.
+- HD textures: 451 more added, for characters, portraits, buildings, items, plants, fences, maps and menus.
+- HD textures: colours now match the original game. Some had shifted, for example the brown wood frames had turned orange.
+- Dialog box: fixed the dark bands, the uneven frame colour and the thin lines around the box and under the text.
+- Stamina bar, clock, small map, buttons and menus: rebuilt with the original colours and clean edges.
+- Big map: no more seam down the middle.
+
+Version 1.2 (25 December 2026)
+- Fixed the line across the blue sky and the cut-off clouds in the opening and title screen.
+- HD textures that repeat, such as trees, no longer show a line where their edges meet.
+- Indonesian: the name "Harvest Goddess" is kept in English instead of "Dewi Panen".
+- Checked with Xbox 360 and PS4 controllers: all buttons, the left stick, and plugging in or unplugging while playing.
+- Added this changelog.
+
+Version 1.1 (25 December 2026)
+- New Language tab in the F1 menu: English or Bahasa Indonesia. You can switch while playing, and the choice is remembered.
+- Indonesian translation of the menus, items, requests, TV, villager dialogue and story events. Labels drawn as pictures stay in English.
+
+Version 1.0
+- The game runs natively on Windows as HeroOfLeafValley.exe, without a PSP emulator, at its original 30 fps.
+- Sharper picture: the game is drawn at a higher resolution than on the PSP.
+- HD textures, and "Make HD textures.bat" to upscale more textures collected while you play.
+- Corrected lighting and shadows.
+- Keyboard controls: WASD to walk, arrow keys for the D-pad, K / L for Cross / Circle, J / I for Square / Triangle, E / U for L / R, Enter for Start, Space for Select. They can be changed in the F1 menu.
+- Controller support.
+- Cheats tab in the F1 menu, with a checkbox for each cheat in cheats\ULUS10458.ini.
+- Saves are kept in %APPDATA%\HMHoLV as SaveData1, SaveData2 and so on, matching the slot number. The folder appears after the first save.
+- Game icon added, and no console window opens with the game.
+- Fixed the "failed loading SDL3 library" message at start.
+- Installer: setup.exe on an ISO file.
